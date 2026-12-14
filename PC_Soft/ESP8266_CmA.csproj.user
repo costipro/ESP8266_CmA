@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="CommandLineControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FormM.CommandFiles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Commands.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Initialization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.MonitorColors.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Performance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Serial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.Settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormM.UiStyling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MonitorKeywordColorsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SplashForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
